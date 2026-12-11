@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Strategic priorities for designing, developing, and maintaining a secure, usable, reliable digital environment.">
+  <title>Building a Better Digital Environment | DevOps Strategy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Digital Environment Strategy home">
+        <span class="brand-mark">D<span>+</span></span>
+        <span>Digital Environment<span class="brand-sub">DEVOPS STRATEGY</span></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#systems">Systems</a>
+        <a href="#architecture">Information</a>
+        <a href="#experience">Experience</a>
+        <a href="#security">Security</a>
+        <a href="#lifecycle">Lifecycle</a>
+        <a href="#priorities">Priorities</a>
+        <a class="nav-cta" href="#references">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A STRATEGIC DEVOPS BLUEPRINT</p>
+        <h1>Building a Better<br><span>Digital Environment.</span></h1>
+        <p class="hero-lede">A practical strategy for creating digital systems that are reliable, understandable, accessible, and secure throughout their entire lifecycle.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#systems">Explore the strategy <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#lifecycle">View the project lifecycle <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>04</strong><span>Strategic focus areas</span></div>
+          <div><strong>06</strong><span>Lifecycle stages</span></div>
+          <div><strong>01</strong><span>Connected approach</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of connected digital systems">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="node node-top"><span>UX</span></div>
+        <div class="node node-left"><span>DATA</span></div>
+        <div class="node node-right"><span>SEC</span></div>
+        <div class="node node-bottom"><span>OPS</span></div>
+        <div class="core"><div class="core-icon">⌘</div><strong>ONE<br>SYSTEM</strong><small>DESIGN · BUILD · RUN</small></div>
+        <div class="art-caption">CONNECTED BY DESIGN</div>
+      </div>
+      <div class="hero-bottom container"><span>01 / STRATEGY OVERVIEW</span><span>DESIGN WITH PURPOSE. BUILD WITH CARE.</span></div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow dark"><span class="eyebrow-line"></span> THE BIG PICTURE</p>
+          <h2>Technology should work <em>for people</em>, not the other way around.</h2>
+        </div>
+        <div class="intro-copy">
+          <p>A successful digital environment is more than a website, application, or collection of servers. It is a connected system of people, processes, information, and technology. Decisions made during planning affect how a product is built, how people use it, and how safely it can be maintained.</p>
+          <p>As the lead architect on a DevOps team, I would advocate for four priorities from the beginning: strong system foundations, clear information architecture, thoughtful user experience, and security that is built into the process.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section-tint" id="systems">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark"><span class="eyebrow-line"></span> 01 / FOUNDATION</p><h2>Systems design, engineering<br>&amp; organization</h2></div>
+          <p class="section-summary">Build a dependable foundation that can adapt as the organization and its users grow.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="card-icon blue-icon">⌘</div><h3>Design for reliability</h3>
+            <p>Choose an architecture that fits the actual needs of the organization. Plan for capacity, backups, recovery, monitoring, and failure instead of assuming systems will always work perfectly.</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon violet-icon">↗</div><h3>Automate repeatable work</h3>
+            <p>Use version control, automated testing, and consistent build and deployment pipelines. Automation reduces avoidable manual errors and makes releases easier to repeat.</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon teal-icon">◎</div><h3>Organize around collaboration</h3>
+            <p>Development, operations, security, and design should share responsibility and communicate throughout the project. Clear ownership helps teams resolve issues faster.</p>
+          </article>
+        </div>
+        <div class="callout">
+          <div class="callout-label">MY PRIORITY</div>
+          <div><h3>Reliability before unnecessary complexity.</h3><p>I would advocate for a system that is easy to understand, maintain, and improve. Adding technology simply because it is new can create more work and more points of failure. The team should select tools based on requirements, long-term support, and measurable value.</p></div>
+        </div>
+        <p class="source-note">Research connection: Google’s Site Reliability Engineering guidance emphasizes service reliability, monitoring, automation, and operational practices across the system lifecycle (Beyer et al., 2016).</p>
+      </div>
+    </section>
+
+    <section class="section-pad" id="architecture">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark"><span class="eyebrow-line"></span> 02 / STRUCTURE</p><h2>Content &amp; information<br>architecture</h2></div>
+          <p class="section-summary">Make information easy to find, understand, and use by organizing it around real user needs.</p>
+        </div>
+        <div class="architecture-layout">
+          <div class="architecture-visual">
+            <div class="ia-root">DIGITAL CONTENT</div>
+            <div class="ia-stem"></div>
+            <div class="ia-branches">
+              <div class="ia-branch"><span class="ia-dot"></span><strong>ORGANIZE</strong><small>Group related content</small></div>
+              <div class="ia-branch"><span class="ia-dot"></span><strong>LABEL</strong><small>Use clear language</small></div>
+              <div class="ia-branch"><span class="ia-dot"></span><strong>NAVIGATE</strong><small>Show users where to go</small></div>
+              <div class="ia-branch"><span class="ia-dot"></span><strong>SEARCH</strong><small>Help users find specifics</small></div>
+            </div>
+            <div class="ia-foot">A CLEAR STRUCTURE REDUCES FRICTION</div>
+          </div>
+          <div class="architecture-copy">
+            <h3>Good structure makes a digital space feel intuitive.</h3>
+            <p>Information architecture is the way content is organized, labeled, and connected. A user should not have to guess where information is located or learn an organization's internal terminology just to complete a basic task.</p>
+            <ul class="check-list">
+              <li><span>✓</span> Group pages and information into logical categories.</li>
+              <li><span>✓</span> Use consistent labels that match users' language.</li>
+              <li><span>✓</span> Keep navigation predictable across the experience.</li>
+              <li><span>✓</span> Make important information searchable and current.</li>
+            </ul>
+            <div class="mini-quote"><span>“</span><p>People should be able to find what they need without having to understand how the organization is structured behind the scenes.</p></div>
+          </div>
+        </div>
+        <div class="callout">
+          <div class="callout-label">MY PRIORITY</div>
+          <div><h3>Clarity over cleverness.</h3><p>I would advocate for straightforward navigation and plain-language labels. A design may look impressive, but it is not successful if users cannot find what they came for. I would also review content regularly so outdated or duplicated information does not create confusion.</p></div>
+        </div>
+        <p class="source-note">Research connection: Rosenfeld, Morville, and Arango (2015) describe information architecture through organization, labeling, navigation, and search systems.</p>
+      </div>
+    </section>
+
+    <section class="section-pad section-tint" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark"><span class="eyebrow-line"></span> 03 / HUMAN-CENTERED DESIGN</p><h2>User experience &amp;<br>visual design</h2></div>
+          <p class="section-summary">Create a consistent, accessible experience that works for people with different needs, devices, and abilities.</p>
+        </div>
+        <div class="ux-grid">
+          <div class="ux-copy">
+            <h3>Start with the person using the product.</h3>
+            <p>User experience includes every interaction a person has with a digital product. Visual design supports that experience through layout, color, typography, spacing, and clear visual hierarchy.</p>
+            <p>I would ask users what they are trying to accomplish, observe where they struggle, and test early designs before investing too much time in development.</p>
+            <div class="ux-principles">
+              <div><b>01</b><span><strong>Accessible</strong><small>Design for different abilities and assistive technologies.</small></span></div>
+              <div><b>02</b><span><strong>Consistent</strong><small>Use familiar patterns, readable type, and clear feedback.</small></span></div>
+              <div><b>03</b><span><strong>Responsive</strong><small>Support phones, tablets, laptops, and desktops.</small></span></div>
+              <div><b>04</b><span><strong>Tested</strong><small>Use feedback and usability testing to improve the design.</small></span></div>
+            </div>
+          </div>
+          <div class="ux-demo">
+            <div class="demo-window">
+              <div class="demo-top"><span></span><span></span><span></span><small>EXAMPLE DASHBOARD</small></div>
+              <div class="demo-body">
+                <div class="demo-side"><div class="demo-logo"></div><i></i><i></i><i></i><i></i></div>
+                <div class="demo-main"><small>WELCOME BACK</small><h4>Your workspace</h4><div class="demo-cards"><div><small>PROJECTS</small><b>08</b></div><div><small>COMPLETED</small><b>24</b></div></div><div class="demo-line"></div><div class="demo-line short"></div><div class="demo-button">View activity →</div></div>
+              </div>
+            </div>
+            <p class="demo-caption">A visual example of a simple, consistent interface.</p>
+          </div>
+        </div>
+        <div class="callout">
+          <div class="callout-label">MY PRIORITY</div>
+          <div><h3>Accessibility is part of quality, not an optional feature.</h3><p>I would advocate for accessibility checks during design and testing, not as a last-minute task. Following WCAG 2.2 principles helps make content perceivable, operable, understandable, and robust. These practices can improve usability for everyone, not only users with disabilities.</p></div>
+        </div>
+        <p class="source-note">Research connection: The W3C’s Web Content Accessibility Guidelines (WCAG) 2.2 provide testable recommendations for making web content more accessible (World Wide Web Consortium, 2024).</p>
+      </div>
+    </section>
+
+    <section class="section-pad security-section" id="security">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> 04 / TRUST &amp; RESPONSIBILITY</p><h2>Security, privacy<br>&amp; ethics</h2></div>
+          <p class="section-summary">Protect the organization and its users by making security a shared responsibility from the first design decision.</p>
+        </div>
+        <div class="security-layout">
+          <div class="security-copy">
+            <h3>Security cannot be saved for the end.</h3>
+            <p>Security decisions affect architecture, data collection, access, development, deployment, and maintenance. If security is added only after a product is built, weaknesses may be harder and more expensive to fix.</p>
+            <p>I would promote a secure development process that includes threat modeling, least-privilege access, secure configuration, code and dependency checks, testing, logging, and a plan for responding to vulnerabilities.</p>
+            <div class="security-points">
+              <div><span>01</span><p><strong>Protect information</strong><small>Collect only what is needed and limit access to sensitive data.</small></p></div>
+              <div><span>02</span><p><strong>Build securely</strong><small>Review code, dependencies, configurations, and permissions.</small></p></div>
+              <div><span>03</span><p><strong>Prepare to respond</strong><small>Monitor systems, document incidents, and practice recovery.</small></p></div>
+              <div><span>04</span><p><strong>Consider ethical impact</strong><small>Evaluate privacy, bias, transparency, and who could be harmed.</small></p></div>
+            </div>
+          </div>
+          <div class="security-graphic" aria-label="Security shield illustration">
+            <div class="shield-ring ring-a"></div><div class="shield-ring ring-b"></div>
+            <div class="shield"><div class="shield-check">✓</div></div>
+            <div class="security-tag tag-one">PRIVACY</div><div class="security-tag tag-two">INTEGRITY</div><div class="security-tag tag-three">TRUST</div>
+          </div>
+        </div>
+        <div class="security-callout"><strong>My position:</strong> A digital environment is not truly successful if it is convenient but unsafe. I would rather address a risk early than explain later why a preventable issue exposed user information or disrupted a service.</div>
+        <p class="source-note light-source">Research connection: NIST’s Secure Software Development Framework recommends preparing the organization, protecting software, producing well-secured software, and responding to vulnerabilities (Souppaya et al., 2022). NIST CSF 2.0 also provides a risk-management structure for governing, identifying, protecting, detecting, responding, and recovering (Pascoe et al., 2024).</p>
+      </div>
+    </section>
+
+    <section class="section-pad" id="lifecycle">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark"><span class="eyebrow-line"></span> CONNECTING THE WORK</p><h2>Priorities across the<br>project lifecycle</h2></div>
+          <p class="section-summary">These focus areas are not separate checkboxes. They should influence every phase, from the first conversation to ongoing improvement.</p>
+        </div>
+        <div class="lifecycle">
+          <div class="life-step"><div class="life-number">01</div><h3>Plan</h3><p>Identify goals, stakeholders, user needs, risks, and success measures.</p><small>REQUIREMENTS · SCOPE</small></div>
+          <div class="life-step"><div class="life-number">02</div><h3>Design</h3><p>Define architecture, data flows, content structure, and accessible user journeys.</p><small>ARCHITECTURE · PROTOTYPES</small></div>
+          <div class="life-step"><div class="life-number">03</div><h3>Develop</h3><p>Use version control, secure coding practices, code reviews, and automated builds.</p><small>CODE · COLLABORATION</small></div>
+          <div class="life-step"><div class="life-number">04</div><h3>Test</h3><p>Test functionality, security, performance, accessibility, and usability.</p><small>QUALITY · VALIDATION</small></div>
+          <div class="life-step"><div class="life-number">05</div><h3>Deploy</h3><p>Release through controlled pipelines with monitoring and rollback plans.</p><small>RELEASE · MONITORING</small></div>
+          <div class="life-step"><div class="life-number">06</div><h3>Improve</h3><p>Review incidents, user feedback, performance, and changing risks.</p><small>LEARN · ITERATE</small></div>
+        </div>
+        <div class="lifecycle-note"><span class="loop-icon">↻</span><p><strong>Continuous improvement:</strong> The lifecycle repeats. Feedback from real users and system monitoring should inform the next round of planning and development.</p></div>
+      </div>
+    </section>
+
+    <section class="section-pad section-tint" id="priorities">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark"><span class="eyebrow-line"></span> LEADERSHIP &amp; ADVOCACY</p><h2>What I would prioritize<br>as lead architect</h2></div>
+          <p class="section-summary">My role would be to keep the team focused on outcomes that matter over the long term, not just getting a product launched.</p>
+        </div>
+        <div class="priority-list">
+          <article><span class="priority-index">01</span><div><h3>Security and privacy by design</h3><p>Security has the potential to affect every part of a digital environment. I would make risk reviews, secure development practices, and data protection expectations part of normal team workflows.</p></div><span class="priority-tag">NON-NEGOTIABLE</span></article>
+          <article><span class="priority-index">02</span><div><h3>Reliability and maintainability</h3><p>I would prioritize clear architecture, automated testing, monitoring, and documentation. A system needs to keep working after launch and be manageable by the people responsible for it.</p></div><span class="priority-tag">FOUNDATION</span></article>
+          <article><span class="priority-index">03</span><div><h3>Accessible, user-centered experiences</h3><p>I would involve users early and continue testing with them. The product should be understandable and usable across devices and abilities, not designed around assumptions made by the development team.</p></div><span class="priority-tag">USER VALUE</span></article>
+          <article><span class="priority-index">04</span><div><h3>Clear information and team communication</h3><p>I would establish shared documentation, consistent terminology, clear ownership, and open communication between departments. This reduces confusion and makes future changes easier.</p></div><span class="priority-tag">TEAM ALIGNMENT</span></article>
+        </div>
+        <div class="reflection">
+          <p class="eyebrow dark"><span class="eyebrow-line"></span> FINAL REFLECTION</p>
+          <h2>A launch date is a milestone.<br><em>Long-term success is the goal.</em></h2>
+          <p>My biggest takeaway is that building a digital environment requires more than technical skills. It requires planning, communication, and an understanding of the people who will depend on the system. Each area supports the others: reliable engineering creates a strong foundation, information architecture makes content easier to use, thoughtful design improves the experience, and security helps people trust the environment.</p>
+          <p>As a future IT management and cybersecurity professional, I would advocate for decisions that balance business needs with user needs and long-term risk. I would measure success not only by whether the project launches on time, but also by whether it remains secure, reliable, accessible, and useful as it changes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad references-section" id="references">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark"><span class="eyebrow-line"></span> RESEARCH &amp; SUPPORT</p><h2>References</h2></div>
+          <p class="section-summary">The following sources informed the strategy and recommendations presented throughout this website.</p>
+        </div>
+        <ol class="references-list">
+          <li><span class="ref-number">01</span><div><p>Beyer, B., Jones, C., Petoff, J., &amp; Murphy, N. R. (Eds.). (2016). <em>Site reliability engineering: How Google runs production systems.</em> O’Reilly Media.</p><a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">Read the SRE book online ↗</a></div></li>
+          <li><span class="ref-number">02</span><div><p>Rosenfeld, L., Morville, P., &amp; Arango, J. (2015). <em>Information architecture: For the web and beyond</em> (4th ed.). O’Reilly Media.</p><a href="https://www.oreilly.com/library/view/information-architecture-4th/9781491913529/" target="_blank" rel="noopener">View publisher information ↗</a></div></li>
+          <li><span class="ref-number">03</span><div><p>World Wide Web Consortium. (2024, December 12). <em>Web Content Accessibility Guidelines (WCAG) 2.2.</em></p><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">Read WCAG 2.2 ↗</a></div></li>
+          <li><span class="ref-number">04</span><div><p>Souppaya, M., Scarfone, K., &amp; Dodson, D. (2022). <em>Secure software development framework (SSDF) version 1.1: Recommendations for mitigating the risk of software vulnerabilities</em> (NIST Special Publication 800-218). National Institute of Standards and Technology. <a href="https://doi.org/10.6028/NIST.SP.800-218" target="_blank" rel="noopener">https://doi.org/10.6028/NIST.SP.800-218</a></p></div></li>
+          <li><span class="ref-number">05</span><div><p>Pascoe, C., Quinn, S., &amp; Scarfone, K. (2024). <em>The NIST Cybersecurity Framework (CSF) 2.0</em> (NIST Cybersecurity White Paper 29). National Institute of Standards and Technology. <a href="https://doi.org/10.6028/NIST.CSWP.29" target="_blank" rel="noopener">https://doi.org/10.6028/NIST.CSWP.29</a></p></div></li>
+          <li><span class="ref-number">06</span><div><p>OWASP Foundation. (n.d.). <em>Secure build.</em> OWASP Software Assurance Maturity Model (SAMM).</p><a href="https://owaspsamm.org/model/implementation/secure-build/" target="_blank" rel="noopener">Explore OWASP SAMM ↗</a></div></li>
+        </ol>
+        <p class="apa-note">References are presented in APA 7 style. Web sources were accessed for this project on December 10, 2026.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">D<span>+</span></span><span>Digital Environment<span class="brand-sub">DEVOPS STRATEGY</span></span></a><p>Designed around people. Built for reliability. Protected by design.</p><a href="#home" class="back-top">Back to top ↑</a></div>
+    <div class="container footer-bottom"><span>STRATEGIC DEVOPS PROJECT</span><span>© 2026 · DIGITAL ENVIRONMENT STRATEGY</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
